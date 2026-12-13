@@ -1,0 +1,13 @@
+{
+  "name": "heads-up",
+  "owner": {
+    "name": "muhammad-hamza-liaqat"
+  },
+  "description": "Sounds and desktop notifications when Claude finishes or needs your decision.",
+  "plugins": [
+    {
+      "name": "heads-up",
+      "source": "./"
+    }
+  ]
+}

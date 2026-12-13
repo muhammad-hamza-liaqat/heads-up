@@ -1,0 +1,47 @@
+{
+  "name": "heads-up",
+  "version": "0.3.0",
+  "description": "Plays a sound and shows a desktop notification (macOS and Windows) when Claude finishes, and when it needs your decision.",
+  "author": {
+    "name": "muhammad-hamza-liaqat"
+  },
+  "homepage": "https://github.com/muhammad-hamza-liaqat/heads-up",
+  "repository": "https://github.com/muhammad-hamza-liaqat/heads-up",
+  "license": "MIT",
+  "userConfig": {
+    "doneSound": {
+      "type": "string",
+      "title": "Sound when Claude is done",
+      "description": "bell, chime, marimba, sparkle, attention, or off.",
+      "options": [
+        "bell",
+        "chime",
+        "marimba",
+        "sparkle",
+        "attention",
+        "off"
+      ],
+      "default": "bell"
+    },
+    "decisionSound": {
+      "type": "string",
+      "title": "Sound when Claude needs your decision",
+      "description": "Plays on permission prompts, questions and plan approvals. attention, bell, chime, marimba, sparkle, or off.",
+      "options": [
+        "attention",
+        "bell",
+        "chime",
+        "marimba",
+        "sparkle",
+        "off"
+      ],
+      "default": "attention"
+    },
+    "notification": {
+      "type": "boolean",
+      "title": "Show a desktop notification",
+      "description": "Show a macOS or Windows notification when Claude is done or needs you.",
+      "default": true
+    }
+  }
+}
